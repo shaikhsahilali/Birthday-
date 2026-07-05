@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Principal Sir</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0077b6,#90e0ef,#caf0f8);
+    overflow-x:hidden;
+    text-align:center;
+    color:white;
+}
+
+.container{
+    padding:40px;
+}
+
+h1{
+    font-size:55px;
+    animation:glow 2s infinite alternate;
+}
+
+h2{
+    margin-top:20px;
+    font-size:35px;
+    font:200;
+}
+
+p{
+    margin-top:20px;
+    font-size:22px;
+    max-width:900px;
+    margin-left:auto;
+    margin-right:auto;
+    line-height:1.8;
+    color:black;
+}
+
+@keyframes glow{
+from{
+text-shadow:0 0 10px yellow;
+}
+to{
+text-shadow:0 0 35px white;
+}
+}
+
+.gallery{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:40px;
+}
+
+.gallery img{
+    width:280px;
+    height:350px;
+    object-fit:cover;
+    border-radius:20px;
+    border:5px solid white;
+    box-shadow:0 10px 25px rgba(0,0,0,.4);
+    transition:.5s;
+}
+
+.gallery img:hover{
+    transform:scale(1.08);
+}
+
+footer{
+    margin-top:50px;
+    padding:20px;
+    font-size:22px;
+}
+
+/* Balloon */
+
+.balloon{
+position:absolute;
+bottom:-150px;
+width:70px;
+height:90px;
+border-radius:50%;
+animation:float 10s linear infinite;
+}
+
+.balloon:after{
+content:"";
+position:absolute;
+width:2px;
+height:80px;
+background:white;
+left:34px;
+top:90px;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+}
+100%{
+transform:translateY(-130vh);
+}
+}
+
+/* Confetti */
+
+.confetti{
+position:fixed;
+width:10px;
+height:10px;
+top:-10px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(720deg);
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎉 Happy Birthday 🎉</h1>
+
+<h2>Respected Principal<br><br>
+Mr. Godvyn Saldanha
+</h2>
+
+<p>
+On this wonderful occasion, we extend our heartfelt birthday wishes to our
+respected Principal, <b>Mr. Godvyn Saldanha</b>.
+
+Your inspiring leadership, dedication, wisdom, and kindness motivate every
+student and teacher every day.
+
+May this special day bring you happiness, good health, success, and countless
+blessings.
+
+Wishing you many more years of inspiring excellence.
+
+🎂 Happy Birthday Sir! 🎂
+</p>
+
+<div class="gallery">
+
+
+<center><img src="Godvyn.jpg"></center>
+
+
+</div>
+
+<footer>
+Made with ❤️ by 9th Grade Students
+</footer>
+
+</div>
+
+<!-- Optional Music -->
+
+<audio autoplay loop>
+<source src="bIRTHDAY.mp3" type="audio/mp3">
+</audio>
+
+
+<script>
+
+// Balloons
+
+const colors=["red","yellow","blue","green","pink","orange","purple"];
+
+for(let i=0;i<25;i++){
+
+let b=document.createElement("div");
+
+b.className="balloon";
+
+b.style.left=Math.random()*100+"%";
+
+b.style.background=colors[Math.floor(Math.random()*colors.length)];
+
+b.style.animationDuration=(8+Math.random()*5)+"s";
+
+b.style.animationDelay=Math.random()*5+"s";
+
+document.body.appendChild(b);
+
+}
+
+// Confetti
+
+for(let i=0;i<180;i++){
+
+let c=document.createElement("div");
+
+c.className="confetti";
+
+c.style.left=Math.random()*70+"vw";
+
+c.style.background=colors[Math.floor(Math.random()*colors.length)];
+
+c.style.animationDuration=(3+Math.random()*5)+"s";
+
+c.style.animationDelay=Math.random()*3+"s";
+
+document.body.appendChild(c);
+
+}
+
+</script>
+
+</body>
+</html>
